@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProductHub | Delete Product</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <main class="container narrow page-content">
+    <p class="eyebrow">DELETE /products/{id}</p>
+
+    <h1>Delete Product</h1>
+
+    <p class="muted">
+      Enter the ID of the product you want to remove.
+    </p>
+
+    <form id="deleteForm" class="card inline-form">
+      <label for="productId">
+        Product ID
+      </label>
+
+      <input
+        id="productId"
+        type="number"
+        min="1"
+        required
+        placeholder="1"
+      />
+
+      <button class="button danger" type="submit">
+        Delete product
+      </button>
+    </form>
+
+    <div id="result" class="result"></div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/delete.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProductHub | Search</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <main class="container page-content">
+    <p class="eyebrow">GET /products/search?q=...</p>
+
+    <h1>Search Products</h1>
+
+    <form id="searchForm" class="search-form">
+      <input
+        id="query"
+        required
+        placeholder="Search by product name..."
+      />
+
+      <button class="button" type="submit">
+        Search
+      </button>
+    </form>
+
+    <p id="status" class="status"></p>
+
+    <div id="productGrid" class="product-grid"></div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

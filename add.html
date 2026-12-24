@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProductHub | Add Product</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <main class="container narrow page-content">
+    <p class="eyebrow">POST /products/add</p>
+
+    <h1>Add Product</h1>
+
+    <p class="muted">
+      Fill in the form. The API returns the newly created product.
+    </p>
+
+    <form id="addForm" class="card form-grid">
+      <label>
+        Product title
+        <input
+          name="title"
+          required
+          placeholder="e.g. Wireless Keyboard"
+        />
+      </label>
+
+      <label>
+        Price
+        <input
+          name="price"
+          type="number"
+          min="0"
+          step="0.01"
+          required
+          placeholder="49.99"
+        />
+      </label>
+
+      <label>
+        Brand
+        <input
+          name="brand"
+          placeholder="Optional brand"
+        />
+      </label>
+
+      <label>
+        Category
+        <input
+          name="category"
+          placeholder="Optional category"
+        />
+      </label>
+
+      <label class="full">
+        Description
+        <textarea
+          name="description"
+          rows="4"
+          placeholder="Describe the product"
+        ></textarea>
+      </label>
+
+      <button class="button full" type="submit">
+        Add product
+      </button>
+    </form>
+
+    <div id="result" class="result"></div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/add.js"></script>
+</body>
+</html>
